@@ -309,7 +309,7 @@ const fetchTours = async () => {
           if (!res.ok) throw new Error('Delete failed.');
           await fetchTours();
         } catch (err) {
-          alert('Error deleting tour.');
+          alert('Error deleting tour');
           console.error(err);
         }
       });
